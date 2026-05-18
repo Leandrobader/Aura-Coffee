@@ -7,11 +7,59 @@
     <meta name="description" content="Proyecto blog de cafeteria" />
     <meta name="keywords" content="html5, css3, bootstrap, landing, cafe, cafeteria" />
     <link rel="icon" href="./img/logo.png">
+    <!-- tipografia -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- link bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- link FontAwesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- link estilos -->
+    <link rel="stylesheet" href="./css/styles.css">
     <title>Aura Coffee</title>
 </head>
 <body>
-    <header></header>
-    <main></main>
+    <header>
+  <nav class="navbar navbar-expand-lg navbar-custom" data-bs-theme="dark">
+    <div class="container">
+      <!-- LOGO -->
+      <a class="navbar-brand" href="#">
+        <img src="./img/Logo Aura final.png" alt="Logo AuraCoffee">
+      </a>
+
+      <!-- Botón hamburguesa -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links centrados -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active subrayado" aria-current="page" href="#">INICIO</a></li>
+          <li class="nav-item"><a class="nav-link subrayado" href="#">LOCALES</a></li>
+          <li class="nav-item"><a class="nav-link subrayado" href="#">SOBRE NOSOTROS</a></li>
+          <li class="nav-item"><a class="nav-link subrayado" href="#">CONTACTO</a></li>
+          <li class="nav-item d-lg-none">
+            <a class="social-icons" href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a class="social-icons" href="#"><i class="fa-brands fa-instagram"></i></a>
+          </li>
+        </ul>
+      </div>
+      <div class="d-none d-lg-block">
+        <a class="social-icons" href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a class="social-icons" href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </nav>
+</header>
+    <main>
+    </main>
     <footer></footer>
+
+    <!-- javascript bootstrap -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
